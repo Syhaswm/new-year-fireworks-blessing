@@ -1,0 +1,15 @@
+{
+  "name": "新年烟花祝福",
+  "version": "1.0.0",
+  "description": "跨年烟花祝福页面",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve -s ."
+  },
+  "keywords": ["烟花", "祝福", "新年"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.0.0"
+  }
+}
